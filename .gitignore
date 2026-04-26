@@ -1,0 +1,22 @@
+# Local secrets
+local.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
+
+# Build outputs and logs
+build/
+.gradle/
+*.log
+*.tmp
+*.bak
+.codex-watch/
+
+# Do not commit APKs into the repo by default.
+# Upload APKs through GitHub Releases instead.
+downloads/*.apk
+
